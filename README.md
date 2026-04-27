@@ -1,2 +1,2 @@
 # bin
-some bins for some projects
+some bins for some projects test
